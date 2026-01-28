@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samuel Sefa | Frontend Developer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔷</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Raleway:wght@700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+            <a href="about.html" class="logo" title="Go to About page">SS</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="about.html" class="nav-link">About Me</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                    <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="hero-word">Samuel</span>
+                        <span class="hero-word">Sefa</span>
+                    </h1>
+                    <p class="hero-subtitle">Frontend Developer</p>
+                    <p class="hero-description">Crafting responsive, accessible web experiences that solve real problems and delight users</p>
+                    
+                    <div class="hero-cta">
+                        <a href="about.html" class="cta-button primary">About Me</a>
+                        <a href="#projects" class="cta-button secondary">View My Work</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="code-symbol">&lt;/&gt;</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <h2>Featured Projects</h2>
+                <p>Building products that matter</p>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card fade-in delay-1">
+                    <div class="project-header">
+                        <h3>E-Commerce Platform</h3>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                    <p class="project-description">Built a fully responsive e-commerce platform with product filtering and checkout flow.</p>
+                    <div class="project-meta">
+                        <div><strong>Result:</strong> 40% improvement in mobile conversions</div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo →</a>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card fade-in delay-2">
+                    <div class="project-header">
+                        <h3>Task Management App</h3>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">LocalStorage</span>
+                        </div>
+                    </div>
+                    <p class="project-description">Minimal task management application with drag-and-drop and dark mode support.</p>
+                    <div class="project-meta">
+                        <div><strong>Achievement:</strong> Smooth interactions without libraries</div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo →</a>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card fade-in delay-3">
+                    <div class="project-header">
+                        <h3>Portfolio Website</h3>
+                        <div class="project-tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Animation</span>
+                        </div>
+                    </div>
+                    <p class="project-description">Personal portfolio with smooth scroll animations and responsive design.</p>
+                    <div class="project-meta">
+                        <div><strong>Learning:</strong> CSS animations and intersection observer</div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo →</a>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card fade-in delay-4">
+                    <div class="project-header">
+                        <h3>Weather Application</h3>
+                        <div class="project-tags">
+                            <span class="tag">API</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                    </div>
+                    <p class="project-description">Real-time weather app with location-based features and API integration.</p>
+                    <div class="project-meta">
+                        <div><strong>Skills:</strong> Async/await, error handling, data transformation</div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo →</a>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card fade-in delay-5">
+                    <div class="project-header">
+                        <h3>Design System Library</h3>
+                        <div class="project-tags">
+                            <span class="tag">CSS</span>
+                            <span class="tag">Components</span>
+                            <span class="tag">Documentation</span>
+                        </div>
+                    </div>
+                    <p class="project-description">Reusable component library with standardized design patterns.</p>
+                    <div class="project-meta">
+                        <div><strong>Impact:</strong> 50% faster UI development</div>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="project-link">Live Demo →</a>
+                        <a href="#" class="project-link">GitHub →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills" style="background-color: var(--color-background-secondary); padding: var(--spacing-2xl) 0;">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <h2>Skills & Tools</h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card fade-in delay-1">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML5</span>
+                        <span class="skill-tag">CSS3</span>
+                        <span class="skill-tag">JavaScript (ES6+)</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in delay-2">
+                    <h3>Frameworks</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Sass/SCSS</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in delay-3">
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+
+                <div class="skill-card fade-in delay-4">
+                    <h3>Concepts</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Responsive Design</span>
+                        <span class="skill-tag">Web Accessibility</span>
+                        <span class="skill-tag">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact" style="padding: var(--spacing-2xl) 0;">
+        <div class="section-container">
+            <div class="section-header fade-in">
+                <h2>Let's Work Together</h2>
+                <p>Got a project in mind? Reach out!</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="slide-in-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="6" autocomplete="off" required></textarea>
+                        </div>
+
+                        <button type="submit" class="cta-button primary">Send Message</button>
+                    </form>
+                    <div id="formSuccess" style="display: none; background: rgba(16, 185, 129, 0.1); border: 1px solid var(--color-success); border-radius: var(--radius-lg); padding: var(--spacing-lg); text-align: center; color: var(--color-success); font-weight: 600;">
+                        <p>✓ Thanks for reaching out! I'll get back to you soon.</p>
+                    </div>
+                </div>
+
+                <div class="slide-in-right">
+                    <h3 style="margin-bottom: var(--spacing-lg); color: var(--color-text);">Connect</h3>
+                    <div class="social-links">
+                        <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="social-link">
+                            <span>Twitter</span>
+                        </a>
+                        <a href="mailto:samuel@example.com" class="social-link">
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="section-container" style="text-align: center; color: var(--color-text-secondary);">
+            <p>&copy; 2025 Samuel Sefa. All rights reserved.</p>
+            <p>Built with ❤️ using HTML, CSS & JavaScript</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
